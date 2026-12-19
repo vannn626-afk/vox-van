@@ -1,0 +1,192 @@
+{
+  "fps": 60,
+  "audioDurationSec": 71.471,
+  "totalDurationSec": 72.65,
+  "scenes": [
+    {
+      "id": "hook",
+      "index": 1,
+      "tag": "01 / HOOK",
+      "title": "Kenapa Web Ini Beda",
+      "startSec": 0.0,
+      "endSec": 6.65
+    },
+    {
+      "id": "thousands",
+      "index": 2,
+      "tag": "02 / SKALA",
+      "title": "Reaction Tembus Ribuan",
+      "startSec": 6.65,
+      "endSec": 14.85
+    },
+    {
+      "id": "freelimit",
+      "index": 3,
+      "tag": "03 / AKSES",
+      "title": "Gratis 5x Limit Harian",
+      "startSec": 14.85,
+      "endSec": 21.85
+    },
+    {
+      "id": "threesteps",
+      "index": 4,
+      "tag": "04 / CARA KERJA",
+      "title": "Tiga Langkah & Real-Time",
+      "startSec": 21.85,
+      "endSec": 35.6
+    },
+    {
+      "id": "redeem",
+      "index": 5,
+      "tag": "05 / REDEEM",
+      "title": "Bonus Token Permanen",
+      "startSec": 35.6,
+      "endSec": 44.5
+    },
+    {
+      "id": "shop",
+      "index": 6,
+      "tag": "06 / HARGA",
+      "title": "Shop Harga Terjangkau",
+      "startSec": 44.5,
+      "endSec": 54.8
+    },
+    {
+      "id": "security",
+      "index": 7,
+      "tag": "07 / KEAMANAN",
+      "title": "Server-Side HttpOnly",
+      "startSec": 54.8,
+      "endSec": 63.0
+    },
+    {
+      "id": "closing",
+      "index": 8,
+      "tag": "08 / KESIMPULAN",
+      "title": "VANNAEL RCH",
+      "startSec": 63.0,
+      "endSec": 72.65
+    }
+  ],
+  "captions": [
+    {
+      "sceneIndex": 0,
+      "startSec": 0.0,
+      "endSec": 4.4,
+      "text": "Kebanyakan web tool WhatsApp Channel itu berantakan dan penuh iklan.",
+      "highlight": "berantakan"
+    },
+    {
+      "sceneIndex": 0,
+      "startSec": 4.4,
+      "endSec": 6.65,
+      "text": "Tapi web satu ini... beda.",
+      "highlight": "beda."
+    },
+    {
+      "sceneIndex": 1,
+      "startSec": 6.65,
+      "endSec": 10.6,
+      "text": "Ini VANNAEL RCH, utility web untuk kirim reaction WhatsApp Channel",
+      "highlight": "VANNAEL RCH"
+    },
+    {
+      "sceneIndex": 1,
+      "startSec": 10.6,
+      "endSec": 14.85,
+      "text": "yang hasilnya bisa tembus ribuan.",
+      "highlight": "tembus ribuan."
+    },
+    {
+      "sceneIndex": 2,
+      "startSec": 14.85,
+      "endSec": 17.3,
+      "text": "Dan yang paling penting? Gratis.",
+      "highlight": "Gratis."
+    },
+    {
+      "sceneIndex": 2,
+      "startSec": 17.3,
+      "endSec": 21.85,
+      "text": "User biasa langsung dapat 5 kali free limit harian.",
+      "highlight": "5 kali free limit"
+    },
+    {
+      "sceneIndex": 3,
+      "startSec": 21.85,
+      "endSec": 24.4,
+      "text": "Cara pakainya cuma tiga langkah.",
+      "highlight": "tiga langkah."
+    },
+    {
+      "sceneIndex": 3,
+      "startSec": 24.4,
+      "endSec": 29.8,
+      "text": "Tempel tautan channel, pilih emoji cepat atau custom, lalu klik kirim.",
+      "highlight": "klik kirim."
+    },
+    {
+      "sceneIndex": 3,
+      "startSec": 29.8,
+      "endSec": 35.6,
+      "text": "Statusnya muncul di riwayat real-time hingga 50 aktivitas terakhir.",
+      "highlight": "50 aktivitas"
+    },
+    {
+      "sceneIndex": 4,
+      "startSec": 35.6,
+      "endSec": 40.3,
+      "text": "Limit harian habis? Klaim kode redeem dari Saluran WhatsApp Admin.",
+      "highlight": "kode redeem"
+    },
+    {
+      "sceneIndex": 4,
+      "startSec": 40.3,
+      "endSec": 44.5,
+      "text": "Bonus tokennya permanen dan tidak hangus saat reset.",
+      "highlight": "permanen"
+    },
+    {
+      "sceneIndex": 5,
+      "startSec": 44.5,
+      "endSec": 48.2,
+      "text": "Atau beli limit tambahan di Shop dengan harga terjangkau.",
+      "highlight": "harga terjangkau."
+    },
+    {
+      "sceneIndex": 5,
+      "startSec": 48.2,
+      "endSec": 54.8,
+      "text": "50 token Rp 3.000, 120 token Rp 6.000, sampai 300 token Rp 12.000.",
+      "highlight": "Rp 3.000"
+    },
+    {
+      "sceneIndex": 6,
+      "startSec": 54.8,
+      "endSec": 59.0,
+      "text": "Di balik layar, autentikasinya pakai cookie HttpOnly terenkripsi",
+      "highlight": "HttpOnly"
+    },
+    {
+      "sceneIndex": 6,
+      "startSec": 59.0,
+      "endSec": 63.0,
+      "text": "dan API key yang diproses penuh di sisi server.",
+      "highlight": "sisi server."
+    },
+    {
+      "sceneIndex": 7,
+      "startSec": 63.0,
+      "endSec": 67.8,
+      "text": "Hasil tembus ribuan, gratis 5 limit harian, tampilan sekelas editorial.",
+      "highlight": "sekelas editorial."
+    },
+    {
+      "sceneIndex": 7,
+      "startSec": 67.8,
+      "endSec": 71.5,
+      "text": "Coba langsung di vannael-rch.vercel.app",
+      "highlight": "vannael-rch.vercel.app"
+    }
+  ]
+}
