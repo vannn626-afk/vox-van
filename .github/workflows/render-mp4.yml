@@ -1,0 +1,78 @@
+name: Render VANNAEL RCH Vox MP4
+
+on:
+  push:
+    branches: ["main", "master"]
+  workflow_dispatch:
+    inputs:
+      fps:
+        description: "Frame rate video (60 = super halus, 30 = lebih cepat)"
+        required: true
+        default: "60"
+        type: choice
+        options:
+          - "60"
+          - "30"
+      crf:
+        description: "Kualitas H.264 (16-20 makin kecil makin jernih)"
+        required: true
+        default: "18"
+        type: string
+
+jobs:
+  render-mp4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install FFmpeg & emoji fonts
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg fonts-noto-color-emoji
+
+      - name: Install npm dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Ensure Remotion Headless Chrome
+        run: npx remotion browser ensure
+
+      - name: Auto-sync timeline to voiceover.mp3 pauses
+        env:
+          TARGET_FPS: ${{ github.event.inputs.fps || '60' }}
+        run: node scripts/auto-sync.mjs
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Render 1080x1920 MP4 (Vox Visual Essay)
+        env:
+          RENDER_CRF: ${{ github.event.inputs.crf || '18' }}
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts VannaelVoxReview out/vannael-rch-vox-1080p.mp4 \
+            --codec=h264 \
+            --crf="${RENDER_CRF}" \
+            --pixel-format=yuv420p \
+            --audio-codec=aac \
+            --audio-bitrate=192k \
+            --concurrency=50%
+
+      - name: Verify MP4 output with ffprobe
+        run: |
+          ls -lh out/vannael-rch-vox-1080p.mp4
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 out/vannael-rch-vox-1080p.mp4
+
+      - name: Upload MP4 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vannael-rch-vox-mp4
+          path: out/vannael-rch-vox-1080p.mp4
+          retention-days: 30
