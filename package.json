@@ -1,0 +1,23 @@
+{
+  "name": "vannael-rch-vox-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vox-style 1080x1920 60fps editorial video review of VANNAEL RCH built with Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "sync": "node scripts/auto-sync.mjs",
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render src/index.ts VannaelVoxReview out/vannael-rch-vox-1080p.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "@remotion/google-fonts": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.1",
+    "typescript": "5.6.3"
+  }
+}
